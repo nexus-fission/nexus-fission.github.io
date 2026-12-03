@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overnight Stock Trading: How to Set Up Your Trading Bot for 23 Hours | Nexus Fission</title>
+<meta name="description" content="US stocks trade 23 hours a day from 6 December 2026. What changes, what the night really looks like, and the four things a trading bot must handle: which...">
+<link rel="canonical" href="https://nexus-fission.github.io/overnight-session/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nexus Fission">
+<meta property="og:title" content="Overnight Stock Trading: How to Set Up Your Trading Bot for 23 Hours | Nexus Fission">
+<meta property="og:description" content="US stocks trade 23 hours a day from 6 December 2026. What changes, what the night really looks like, and the four things a trading bot must handle: which...">
+<meta property="og:url" content="https://nexus-fission.github.io/overnight-session/">
+<meta property="og:image" content="https://nexus-fission.github.io/overnight-session/thumbnail.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "Overnight Stock Trading: How to Set Up Your Trading Bot for 23 Hours",
+ "description": "US stocks trade 23 hours a day from 6 December 2026. What changes, what the night really looks like, and the four things a trading bot must handle: which session it is in, a price on every order, which day and which close, and what each position does at 2 am. With a checklist and a session guard in Python. For education only, not financial advice.",
+ "thumbnailUrl": [
+  "https://nexus-fission.github.io/overnight-session/thumbnail.jpg",
+  "https://i.ytimg.com/vi/KfehZajIhg4/maxresdefault.jpg"
+ ],
+ "uploadDate": "2026-11-28T08:00:25Z",
+ "duration": "PT13M15S",
+ "embedUrl": "https://www.youtube.com/embed/KfehZajIhg4",
+ "url": "https://nexus-fission.github.io/overnight-session/",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Nexus Fission",
+  "url": "https://nexus-fission.github.io/"
+ },
+ "hasPart": [
+  {
+   "@type": "Clip",
+   "name": "What is changing",
+   "startOffset": 52,
+   "endOffset": 186,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=52"
+  },
+  {
+   "@type": "Clip",
+   "name": "The night, measured",
+   "startOffset": 186,
+   "endOffset": 273,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=186"
+  },
+  {
+   "@type": "Clip",
+   "name": "Lesson 1: which session am I in?",
+   "startOffset": 273,
+   "endOffset": 337,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=273"
+  },
+  {
+   "@type": "Clip",
+   "name": "Lesson 2: every order needs a price",
+   "startOffset": 337,
+   "endOffset": 433,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=337"
+  },
+  {
+   "@type": "Clip",
+   "name": "Lesson 3: which day, which close?",
+   "startOffset": 433,
+   "endOffset": 530,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=433"
+  },
+  {
+   "@type": "Clip",
+   "name": "Lesson 4: what happens at 2 am?",
+   "startOffset": 530,
+   "endOffset": 616,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=530"
+  },
+  {
+   "@type": "Clip",
+   "name": "Your broker",
+   "startOffset": 616,
+   "endOffset": 689,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=616"
+  },
+  {
+   "@type": "Clip",
+   "name": "Your checklist",
+   "startOffset": 689,
+   "endOffset": 734,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=689"
+  },
+  {
+   "@type": "Clip",
+   "name": "For and against",
+   "startOffset": 734,
+   "endOffset": 795,
+   "url": "https://www.youtube.com/watch?v=KfehZajIhg4&t=734"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top"><a class="brand" href="../">Nexus Fission</a><span class="tag">Trading, made clear</span><a class="yt" href="https://www.youtube.com/@nexusfission">YouTube</a></header>
+<main class="page">
+<article>
+<p class="crumb"><a href="../">Lessons</a> / Options, earnings and volatility</p>
+<h1>Overnight Stock Trading: How to Set Up Your Trading Bot for 23 Hours</h1>
+<p class="meta">November 28, 2026 &middot; 13:15 video</p>
+<p class="lede">US stocks trade 23 hours a day from 6 December 2026. What changes, what the night really looks like, and the four things a trading bot must handle: which session it is in, a price on every order, which day and which close, and what each position does at 2 am. With a checklist and a session guard in Python. For education only, not financial advice.</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/KfehZajIhg4" title="Overnight Stock Trading: How to Set Up Your Trading Bot for 23 Hours" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="asof">Prices and numbers are as of the video's publication, November 28, 2026.</p>
+<p class="code">The code for this lesson: <a href="https://github.com/nexusfissioncode/algo-trading/tree/main/overnight">github.com/nexusfissioncode/algo-trading/tree/main/overnight</a></p>
+<nav class="toc"><h2>In this lesson</h2><ol><li><a href="#part-1">What is changing</a></li><li><a href="#part-2">The night, measured</a></li><li><a href="#part-3">Lesson 1: which session am I in?</a></li><li><a href="#part-4">Lesson 2: every order needs a price</a></li><li><a href="#part-5">Lesson 3: which day, which close?</a></li><li><a href="#part-6">Lesson 4: what happens at 2 am?</a></li><li><a href="#part-7">Your broker</a></li><li><a href="#part-8">Your checklist</a></li><li><a href="#part-9">For and against</a></li></ol></nav>
+<section id="part-1">
+<h2>What is changing <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=52s">Watch from 0:52</a></h2>
+<figure><img src="img/slide-04.jpg" alt="What is changing: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Here is the trading day as most people know it. Normal hours run from half past nine in the morning to four in the afternoon.</p>
+<p>Many brokers already add two more sessions. An early one from four in the morning, and a late one until eight at night.</p>
+<p>Those extra hours are quieter and riskier. Fewer people trade, so prices jump more.</p>
+<p>From December, the gap closes. A night session runs from nine at night to four in the morning.</p>
+<p>Between the late session and the night there is a pause of one hour, from eight to nine.</p>
+<p>In that hour the exchanges clear the day's trades, and the date moves on to tomorrow.</p>
+<p>The week begins on Sunday at nine at night, and ends on Friday at eight. Nothing trades on Saturday.</p>
+<p>Why would anyone trade at night? Turn the world around.</p>
+<p>When it is night in New York, it is the middle of the day in Tokyo and Hong Kong. Many people there want to buy American stocks in their own working day.</p>
+<p>Night trading is not new. But today it happens in one small place.</p>
+<p>At night, your broker sends your order to a private market called a night venue. At Alpaca, that is Blue Ocean.</p>
+<p>From December, the big exchanges open at night too. Nasdaq, the New York Stock Exchange, and Cboe.</p>
+<p>And their prices go onto the tape. That is the one shared price feed that every broker reads.</p>
+<p>The plan is mostly approved. America's market regulator, the SEC, said yes to Nasdaq's rules in April.</p>
+<p>The firm that settles every trade went round the clock in June.</p>
+<p>But the sixth of December is a target. It depends on every piece being ready in time. Nasdaq says it is on track.</p>
+<p>Three rules come with the night.</p>
+<p>First, you must name your price. The brokers we checked take only limit orders at night. A limit order says: this price, or better, or nothing.</p>
+<p>Second, a price can't move more than 20% from where the last session left it. That stops a wild trade.</p>
+<p>Third, at eight at night, the trading date turns to tomorrow.</p>
+<p>This channel is for education only. Nothing here is financial advice. Our demos use a paper account, which trades pretend money.</p>
+</section>
+<section id="part-2">
+<h2>The night, measured <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=186s">Watch from 3:06</a></h2>
+<figure><img src="img/slide-10.jpg" alt="The night, measured: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>First, what does the night really look like? To see it, we need one picture. The order book.</p>
+<p>Above the line are the sellers. Each bar is a price, and how many shares people will sell at it.</p>
+<p>Below are the buyers, and what they will pay.</p>
+<p>The gap between the best seller and the best buyer is the spread. In the day, with thousands of people trading, it is tiny.</p>
+<p>Here is a small script that measures it. It reads two minutes from every hour of one real night, from Alpaca's night feed. Then it reads the next morning.</p>
+<p>Apple. 46 cents at night, four cents in the morning. 11 and a half times wider.</p>
+<p>Even SPY, the busiest fund in the world, was three times wider.</p>
+<p>Here is a whole day for NVIDIA, one of the most traded stocks there is. Each point is the shares traded in one hour.</p>
+<p>The hour the market opens: 237,000,000 shares.</p>
+<p>Now draw a line at 10,000,000 shares an hour. Every hour of the night stays under it.</p>
+<p>At two in the morning, three quarters of 1,000,000 shares. The whole night was less than 1% of the day.</p>
+<p>So at night, the book looks like this. A few small orders, far apart.</p>
+<p>At four one morning, Apple's best buyer offered 354.94. The best seller wanted $360.</p>
+<p>That is a gap of $5. An order that says &quot;any price&quot; would pay it.</p>
+</section>
+<section id="part-3">
+<h2>Lesson 1: which session am I in? <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=273s">Watch from 4:33</a></h2>
+<figure><img src="img/slide-14.jpg" alt="Lesson 1: which session am I in?: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Lesson one. Your bot must know which session it is in.</p>
+<p>Most bots ask the broker one yes or no question before they trade. Is the market open?</p>
+<p>At 20 to ten on Sunday night, here is what the broker says.</p>
+<p>This is a live run, on Sunday night, on our paper account. The script asks Alpaca's clock, and then works out the session itself.</p>
+<p>Alpaca says the market is not open. Its clock only means normal hours.</p>
+<p>But our script names the session. Night. And the night session is trading.</p>
+<p>It also knows the trade date. It is still Sunday in New York, but the trade date is already tomorrow, Monday.</p>
+<p>So a yes or no is not enough. Your bot needs a name for the session.</p>
+<p>Night, early, normal, late, or the pause. And closed, on the weekend and on holidays.</p>
+<p>Our guard does it in a few lines. It reads the time in New York, and the market's calendar of holidays.</p>
+<p class="check">Check: ask your trading code what session it is right now. If it can only say open or closed, it can't tell the night from the day.</p>
+</section>
+<section id="part-4">
+<h2>Lesson 2: every order needs a price <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=337s">Watch from 5:37</a></h2>
+<figure><img src="img/slide-17.jpg" alt="Lesson 2: every order needs a price: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Lesson two. Every order your bot sends at night needs a price.</p>
+<p>A market order says: fill me now, at any price. In the day, any price is close to the last price.</p>
+<p>At night, any price could be the seller $5 away.</p>
+<p>So the night does not take market orders. Alpaca and Robinhood both say: limit orders only.</p>
+<p>Our own wheel bot, from an earlier video, has one. It buys shares with a market order.</p>
+<p>In normal hours that is fine. Sent at night, it waits for the morning. Or the broker refuses it.</p>
+<p>Either way, the bot thinks it bought something it did not.</p>
+<p>Here is our guard at night, live on the paper account. First, a buy of one Apple share, with no price.</p>
+<p>The guard stops it before it leaves. No price, at night, means no order.</p>
+<p>Now the same buy, with a limit price. We took the best buyer's price from the quote a moment before, just under $358.</p>
+<p>Alpaca's paper account accepts it at night, marked as an extended hours order. Its status is new: waiting, not filled. Then the guard cancels it, because this is only a demonstration.</p>
+<p>Where should the price come from? From the spread. The middle of the gap is a fair guide.</p>
+<p>Our guard has two rules. If the gap is too wide, it does not trade at all.</p>
+<p>And it will not pay more than a little past the middle. Set both in one small settings file.</p>
+<p class="check">Check: search the code of your bot for market orders. Each one needs a price, or a rule that it only runs in normal hours.</p>
+</section>
+<section id="part-5">
+<h2>Lesson 3: which day, which close? <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=433s">Watch from 7:13</a></h2>
+<figure><img src="img/slide-21.jpg" alt="Lesson 3: which day, which close?: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Lesson three. Your bot must agree with the market about which day it is.</p>
+<p>At eight at night, the trading date turns to tomorrow. A trade at ten on Monday night counts as Tuesday's trade.</p>
+<p>And it settles one day later, on Wednesday. Settling is when the money and the shares really change hands.</p>
+<p>Which price is &quot;the close&quot;? Here is Amazon, one afternoon.</p>
+<p>On the 20 ninth of October, at four o'clock, the normal close, it was 244.</p>
+<p>Then Amazon released its results, after the bell. In 15 minutes, the price touched 214.</p>
+<p>By eight at night it was near 226. So which is your bot's close: four o'clock, or eight? They are $18 apart.</p>
+<p>Schedules change too. Many bots run jobs on a timer.</p>
+<p>A morning brief at half past six used to run before trading. Now it runs in the middle of the early session.</p>
+<p>An end of day journal at half past four used to run after the market. Now the market is still open.</p>
+<p>Alpaca also warns about dividends. The ex-dividend date is the first day a stock trades without its next payout. Buy it that night, and you do not get the dividend.</p>
+<p>Indicators change as well. An average over six and a half hours is not an average over 23. The night has few trades, and thin ones.</p>
+<p>So decide which hours your numbers come from. A simple choice is to keep indicators on normal hours, and write that down.</p>
+<p class="check">Check: write down which close, which hours and which date your bot uses. Then make every part of the bot agree.</p>
+</section>
+<section id="part-6">
+<h2>Lesson 4: what happens at 2 am? <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=530s">Watch from 8:50</a></h2>
+<figure><img src="img/slide-25.jpg" alt="Lesson 4: what happens at 2 am?: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Lesson four. Decide what each position does at two in the morning.</p>
+<p>News no longer waits for the morning. Something happens in Tokyo in the afternoon, and the stock moves in New York while you sleep.</p>
+<p>A stop order is an order to sell when the price falls to a line. Say Amazon's stop was at 240.</p>
+<p>At many brokers, a stop only works in normal hours. Check yours.</p>
+<p>Here the price fell straight through it after four o'clock. The stop waited for the next morning.</p>
+<p>Options mostly sleep at night. If you sold a covered call, you can't change it at two in the morning.</p>
+<p>Options on some big stocks did get longer hours this October. But only from half past seven in the morning. Not at night.</p>
+<p>So the stock under your option can move all night, and the option can't.</p>
+<p>And the venue itself can fail. On the fifth of August, 2024, trading was unusually heavy.</p>
+<p>Blue Ocean, the night venue, cancelled every trade between 145 and 306 in the morning.</p>
+<p>Trades people thought they had made were taken back. A bot has to handle a fill that disappears.</p>
+<p>So for every position, choose one of three.</p>
+<p>Hold it overnight, on purpose, knowing it can move.</p>
+<p>Protect it with an order that has a price, and works at night.</p>
+<p>Or close it before eight.</p>
+<p class="check">Check: for every open position, write down what happens at two in the morning. If you can't, close it before the night.</p>
+</section>
+<section id="part-7">
+<h2>Your broker <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=616s">Watch from 10:16</a></h2>
+<figure><img src="img/slide-30.jpg" alt="Your broker: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Which brokers let you trade at night? Here are the ones I found.</p>
+<p>Interactive Brokers. Schwab, on its thinkorswim platform. Robinhood, with its 24 hour market. Webull. And Alpaca.</p>
+<p>There are more. And each one picks its own list of stocks, its own hours, and its own order types. So check the one you use.</p>
+<p>Ask your broker five questions. First, can I trade at night at all?</p>
+<p>Second, which stocks? Not every stock is on every broker's night list.</p>
+<p>Third, which order types? Expect limit orders only.</p>
+<p>Fourth, how much can I borrow at night? At Alpaca, it is at most two times your money, less than in the day.</p>
+<p>Fifth, can I switch night trading off? Some bots should.</p>
+<p>Our check script asks Alpaca those five questions, in code.</p>
+<p>Night trading is switched on for this account. There is a setting to switch it off.</p>
+<p>Alpaca's docs say each stock carries a flag, overnight tradable, that says whether it trades at night. Our paper account does not fill it in, so check it on yours.</p>
+<p>And the margin at night is capped at two times, whatever the account allows in the day.</p>
+</section>
+<section id="part-8">
+<h2>Your checklist <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=689s">Watch from 11:29</a></h2>
+<figure><img src="img/slide-33.jpg" alt="Your checklist: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Here is everything on one card. First, name the session.</p>
+<p>Second, give every order a price.</p>
+<p>Third, pick one close and one date, and use them everywhere.</p>
+<p>Fourth, move your scheduled jobs, or tell them which session they run in.</p>
+<p>Fifth, decide what each position does at night.</p>
+<p>Sixth, know your broker's night rules.</p>
+<p>And here is the guard answering it, at night, from code.</p>
+<p>The session, by name, and the trade date.</p>
+<p>Prices: outside normal hours, limit orders only, and which sessions we allow.</p>
+<p>Our two scheduled jobs, and which session each one now falls in.</p>
+<p>What each open position does overnight.</p>
+<p>And what the broker says. Each line is a check answered by code, not by hope.</p>
+</section>
+<section id="part-9">
+<h2>For and against <a class="at" href="https://www.youtube.com/watch?v=KfehZajIhg4&amp;t=734s">Watch from 12:14</a></h2>
+<figure><img src="img/slide-35.jpg" alt="For and against: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Is trading at night good or bad? It has two sides.</p>
+<p>On the good side, you can act on news when it happens, not at half past nine. People in Asia can trade in their own daytime. And with the exchanges open, there should be more buyers and sellers at night.</p>
+<p>On the bad side, prices are thinner, and spreads are wider. Fewer people are watching. And many hedges can't move.</p>
+<p>You don't have to trade at night. For most bots, the simplest choice is to stay in normal hours, on purpose.</p>
+<p>Then switch the night on only for a reason you can write down. In our guard, that is one line in a settings file.</p>
+<p>The session guard and the check scripts are on GitHub, in the channel's code repository.</p>
+<p>This video is for education only, and it is not financial advice. Get your bot ready before the sixth of December.</p>
+</section>
+<aside class="related"><h2>More lessons</h2><ul><li><a href="../backtest-honest/">How to Backtest an Options Strategy in Python (Alpaca)</a></li><li><a href="../earnings-move/">How to Calculate a Stock's Expected Move Before Earnings (NVIDIA Example)</a></li><li><a href="../iron-condor-bot/">How to Build a 0DTE Iron Condor Bot in Python (Alpaca)</a></li></ul></aside>
+</article>
+</main>
+<footer><p>Everything here is for education purposes only, and none of it is financial advice.</p><p><a href="https://www.youtube.com/@nexusfission">Nexus Fission on YouTube</a> &middot; <a href="https://github.com/nexusfissioncode/algo-trading">Code on GitHub</a></p></footer>
+</body>
+</html>

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>0DTE Iron Condor Bot in Python: Strikes, Exits and a Stop Your Broker Won't Hold (Alpaca) | Nexus Fission</title>
+<title>How to Build a 0DTE Iron Condor Bot in Python (Alpaca) | Nexus Fission</title>
 <meta name="description" content="A same-day (0DTE) iron condor on SPY, run by a plain Python program on an Alpaca paper account.">
 <link rel="canonical" href="https://nexus-fission.github.io/iron-condor-bot/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Nexus Fission">
-<meta property="og:title" content="0DTE Iron Condor Bot in Python: Strikes, Exits and a Stop Your Broker Won't Hold (Alpaca) | Nexus Fission">
+<meta property="og:title" content="How to Build a 0DTE Iron Condor Bot in Python (Alpaca) | Nexus Fission">
 <meta property="og:description" content="A same-day (0DTE) iron condor on SPY, run by a plain Python program on an Alpaca paper account.">
 <meta property="og:url" content="https://nexus-fission.github.io/iron-condor-bot/">
 <meta property="og:image" content="https://nexus-fission.github.io/iron-condor-bot/thumbnail.jpg">
@@ -18,7 +18,7 @@
 {
  "@context": "https://schema.org",
  "@type": "VideoObject",
- "name": "0DTE Iron Condor Bot in Python: Strikes, Exits and a Stop Your Broker Won't Hold (Alpaca)",
+ "name": "How to Build a 0DTE Iron Condor Bot in Python (Alpaca)",
  "description": "A same-day (0DTE) iron condor on SPY, run by a plain Python program on an Alpaca paper account. What an iron condor is, from the four legs to the most it can lose; why today's options have no delta on free data, and how the at-the-money straddle gives the expected move instead; then the part most bots get wrong: getting out. Four exit rules - a profit target, a stop, the price touching a short strike, and a closing time before Alpaca's expiry-day cutoff - checked by the program, because the broker holds no stop for an options order, and a closing order that walks its price until it fills. Replays of real days show each rule firing, then a real condor on the paper account. For learning how options and automation work. For education only, not financial advice.",
  "thumbnailUrl": [
   "https://nexus-fission.github.io/iron-condor-bot/thumbnail.jpg",
@@ -127,10 +127,10 @@
 <main class="page">
 <article>
 <p class="crumb"><a href="../">Lessons</a> / Options, earnings and volatility</p>
-<h1>0DTE Iron Condor Bot in Python: Strikes, Exits and a Stop Your Broker Won't Hold (Alpaca)</h1>
+<h1>How to Build a 0DTE Iron Condor Bot in Python (Alpaca)</h1>
 <p class="meta">November 7, 2026 &middot; 15:00 video</p>
 <p class="lede">A same-day (0DTE) iron condor on SPY, run by a plain Python program on an Alpaca paper account. What an iron condor is, from the four legs to the most it can lose; why today's options have no delta on free data, and how the at-the-money straddle gives the expected move instead; then the part most bots get wrong: getting out. Four exit rules - a profit target, a stop, the price touching a short strike, and a closing time before Alpaca's expiry-day cutoff - checked by the program, because the broker holds no stop for an options order, and a closing order that walks its price until it fills. Replays of real days show each rule firing, then a real condor on the paper account. For learning how options and automation work. For education only, not financial advice.</p>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8Qc6DYKewmY" title="0DTE Iron Condor Bot in Python: Strikes, Exits and a Stop Your Broker Won't Hold (Alpaca)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/8Qc6DYKewmY" title="How to Build a 0DTE Iron Condor Bot in Python (Alpaca)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <p class="asof">Prices and numbers are as of the video's publication, November 7, 2026.</p>
 <p class="code">The code for this lesson: <a href="https://github.com/nexusfissioncode/algo-trading/tree/main/iron-condor-bot">github.com/nexusfissioncode/algo-trading/tree/main/iron-condor-bot</a></p>
 <nav class="toc"><h2>In this lesson</h2><ol><li><a href="#part-1">Where we are</a></li><li><a href="#part-2">An option's last day</a></li><li><a href="#part-3">The iron condor</a></li><li><a href="#part-4">Where the strikes go</a></li><li><a href="#part-5">The exits</a></li><li><a href="#part-6">Getting out on a wild day</a></li><li><a href="#part-7">Getting ready</a></li><li><a href="#part-8">Watching a day again</a></li><li><a href="#part-9">A real one</a></li><li><a href="#part-10">If it crashes</a></li><li><a href="#part-11">Every rule tested</a></li><li><a href="#part-12">Taking it further</a></li></ol></nav>
@@ -296,7 +296,7 @@
 <p>Index options like XSP settle in cash and cannot be assigned early. Alpaca trades them, but its data has no index prices yet, so this bot stays on SPY.</p>
 <p>To run it every day without your laptop, the always-on server video sets up the same kind of program on a free cloud machine. The code is on GitHub. This is for education only, and not financial advice: it is about how the trade and the program work, not whether they make money.</p>
 </section>
-<aside class="related"><h2>More lessons</h2><ul><li><a href="../backtest-honest/">Backtesting Options: 4 Mistakes That Fool You, and What to Check (Python, Alpaca)</a></li><li><a href="../earnings-move/">How to Calculate a Stock's Expected Move Before Earnings (NVIDIA Example)</a></li><li><a href="../options-explained/">Options Explained Simply: Calls, Puts and the Greeks in One Picture (Delta, Gamma, Theta, Vega)</a></li></ul></aside>
+<aside class="related"><h2>More lessons</h2><ul><li><a href="../backtest-honest/">How to Backtest an Options Strategy in Python (Alpaca)</a></li><li><a href="../earnings-move/">How to Calculate a Stock's Expected Move Before Earnings (NVIDIA Example)</a></li><li><a href="../options-explained/">Options for Beginners: Calls, Puts and the Greeks Explained</a></li></ul></aside>
 </article>
 </main>
 <footer><p>Everything here is for education purposes only, and none of it is financial advice.</p><p><a href="https://www.youtube.com/@nexusfission">Nexus Fission on YouTube</a> &middot; <a href="https://github.com/nexusfissioncode/algo-trading">Code on GitHub</a></p></footer>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Is a Backtest? I Replayed 10 Years of SPY, One Day at a Time | Nexus Fission</title>
+<meta name="description" content="Backtest It Yourself, part one. What a backtest is and why you need one: a simple rule (own SPY while it closes above its 200-day average) replayed on ten...">
+<link rel="canonical" href="https://nexus-fission.github.io/backtest-01-what-is-a-backtest/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nexus Fission">
+<meta property="og:title" content="What Is a Backtest? I Replayed 10 Years of SPY, One Day at a Time | Nexus Fission">
+<meta property="og:description" content="Backtest It Yourself, part one. What a backtest is and why you need one: a simple rule (own SPY while it closes above its 200-day average) replayed on ten...">
+<meta property="og:url" content="https://nexus-fission.github.io/backtest-01-what-is-a-backtest/">
+<meta property="og:image" content="https://nexus-fission.github.io/backtest-01-what-is-a-backtest/thumbnail.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "What Is a Backtest? I Replayed 10 Years of SPY, One Day at a Time",
+ "description": "Backtest It Yourself, part one. What a backtest is and why you need one: a simple rule (own SPY while it closes above its 200-day average) replayed on ten years of real daily prices from Alpaca, one day at a time, against just holding. With TradingView, a small Python script and its report. For education only, not financial advice.",
+ "thumbnailUrl": [
+  "https://nexus-fission.github.io/backtest-01-what-is-a-backtest/thumbnail.jpg",
+  "https://i.ytimg.com/vi/-ocTKcYi6nA/maxresdefault.jpg"
+ ],
+ "uploadDate": "2026-12-26T05:33:09Z",
+ "duration": "PT7M37S",
+ "embedUrl": "https://www.youtube.com/embed/-ocTKcYi6nA",
+ "url": "https://nexus-fission.github.io/backtest-01-what-is-a-backtest/",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Nexus Fission",
+  "url": "https://nexus-fission.github.io/"
+ },
+ "hasPart": [
+  {
+   "@type": "Clip",
+   "name": "A rule you can write down",
+   "startOffset": 42,
+   "endOffset": 120,
+   "url": "https://www.youtube.com/watch?v=-ocTKcYi6nA&t=42"
+  },
+  {
+   "@type": "Clip",
+   "name": "Replaying the past",
+   "startOffset": 120,
+   "endOffset": 224,
+   "url": "https://www.youtube.com/watch?v=-ocTKcYi6nA&t=120"
+  },
+  {
+   "@type": "Clip",
+   "name": "The first result",
+   "startOffset": 224,
+   "endOffset": 298,
+   "url": "https://www.youtube.com/watch?v=-ocTKcYi6nA&t=224"
+  },
+  {
+   "@type": "Clip",
+   "name": "What your eye misses",
+   "startOffset": 298,
+   "endOffset": 392,
+   "url": "https://www.youtube.com/watch?v=-ocTKcYi6nA&t=298"
+  },
+  {
+   "@type": "Clip",
+   "name": "Why you need one",
+   "startOffset": 392,
+   "endOffset": 418,
+   "url": "https://www.youtube.com/watch?v=-ocTKcYi6nA&t=392"
+  },
+  {
+   "@type": "Clip",
+   "name": "Your checklist",
+   "startOffset": 418,
+   "endOffset": 457,
+   "url": "https://www.youtube.com/watch?v=-ocTKcYi6nA&t=418"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top"><a class="brand" href="../">Nexus Fission</a><span class="tag">Trading, made clear</span><a class="yt" href="https://www.youtube.com/@nexusfission">YouTube</a></header>
+<main class="page">
+<article>
+<p class="crumb"><a href="../">Lessons</a> / More lessons</p>
+<h1>What Is a Backtest? I Replayed 10 Years of SPY, One Day at a Time</h1>
+<p class="meta">December 26, 2026 &middot; 7:37 video</p>
+<p class="lede">Backtest It Yourself, part one. What a backtest is and why you need one: a simple rule (own SPY while it closes above its 200-day average) replayed on ten years of real daily prices from Alpaca, one day at a time, against just holding. With TradingView, a small Python script and its report. For education only, not financial advice.</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-ocTKcYi6nA" title="What Is a Backtest? I Replayed 10 Years of SPY, One Day at a Time" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="asof">Prices and numbers are as of the video's publication, December 26, 2026.</p>
+<p class="code">The code for this lesson: <a href="https://github.com/nexusfissioncode/algo-trading/tree/main/backtest-yourself">github.com/nexusfissioncode/algo-trading/tree/main/backtest-yourself</a></p>
+<nav class="toc"><h2>In this lesson</h2><ol><li><a href="#part-1">A rule you can write down</a></li><li><a href="#part-2">Replaying the past</a></li><li><a href="#part-3">The first result</a></li><li><a href="#part-4">What your eye misses</a></li><li><a href="#part-5">Why you need one</a></li><li><a href="#part-6">Your checklist</a></li></ol></nav>
+<section id="part-1">
+<h2>A rule you can write down <a class="at" href="https://www.youtube.com/watch?v=-ocTKcYi6nA&amp;t=42s">Watch from 0:42</a></h2>
+<figure><img src="img/slide-04.jpg" alt="A rule you can write down: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Let's start with the idea. A backtest needs a rule. Not a feeling, like buy when it looks strong. A rule a computer can follow.</p>
+<p>Here's ours. Own the fund while its closing price is above its 200 day average.</p>
+<p>When it closes below the average, sell, and sit in cash.</p>
+<p>The average is just the mean of the last 200 closing prices. It moves slowly, so it shows the trend under the daily noise.</p>
+<p>Here's the real chart, in TradingView. SPY, one candle a day, for about a year.</p>
+<p>The blue line is the 200 day average. TradingView draws the same average our rule uses.</p>
+<p>On the fourth of December, SPY closed under it. So the rule says sell.</p>
+<p>Then it kept falling, right through the middle of the month. The rule was already out.</p>
+<p>And on Christmas Eve, it closed back above the line, at $740.</p>
+<p>One detail matters a lot. We decide at the close, and we trade at the next open.</p>
+<p>Friday, the fourth of December, closed at 728. You only know that once the day is over.</p>
+<p>So the sale happens at Monday's open, 724.</p>
+<p>A test that trades at a price it couldn't have known is lying to you. That mistake has a name, look ahead, and it fools a lot of tests.</p>
+</section>
+<section id="part-2">
+<h2>Replaying the past <a class="at" href="https://www.youtube.com/watch?v=-ocTKcYi6nA&amp;t=120s">Watch from 2:00</a></h2>
+<figure><img src="img/slide-07.jpg" alt="Replaying the past: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>So what does a backtest actually do? It replays the past, one day at a time.</p>
+<p>It's like replaying a database from its log. Each entry is read in order. You never read ahead.</p>
+<p>On each day, it looks only at what was known by the close. The price, and the average. Then it makes the rule's decision, and moves on.</p>
+<p>There's one catch before the first day. The average needs 200 days of prices.</p>
+<p>Our prices start in January 2016. So the first decision is on the eighteenth of October. The days before it are only used to work out the average.</p>
+<p>Here it is in code. It's a small Python script, and it's on GitHub. First, the rule itself.</p>
+<p>That's the whole rule, in one line. If the close is above the average, own the fund. Otherwise, cash.</p>
+<p>Now let's replay the last few weeks, one row a day. The script takes a start date and an end date. I've sped up the waiting. Each row is one trading day. The date, the close, the average, whether we own the fund, and what happens next.</p>
+<p>The fourth of December. The close, 728, is under the average of 734. So we sell at the next open.</p>
+<p>That's Monday the seventh. From here we're in cash, while the price drops for a week.</p>
+<p>And on Christmas Eve, the close is above the average again. So the rule buys at the next open.</p>
+<p>A backtest is just that table, for every day, done by a program. Here, that's 2561 days.</p>
+<p>Each row only uses what was known that day. The green band shows every stretch the rule owned the fund.</p>
+</section>
+<section id="part-3">
+<h2>The first result <a class="at" href="https://www.youtube.com/watch?v=-ocTKcYi6nA&amp;t=224s">Watch from 3:44</a></h2>
+<figure><img src="img/slide-11.jpg" alt="The first result: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Let's run the whole test. The script fetches ten years of daily prices from Alpaca, then replays every day.</p>
+<p>It prints one small table. The rule, against just holding.</p>
+<p>$10,000 in the rule became 26,300. Just holding became 40,400.</p>
+<p>But look at the worst drop. The rule's deepest fall was 22%. Holding fell almost 34.</p>
+<p>And it sold 31 times. Hold on to that number. The script also wrote a report, so let's open it in the browser. It's one file on this laptop, and every chart in it comes from the same run. So the numbers match.</p>
+<p>So the rule fell less. But it also ended poorer, by about $14,000.</p>
+<p>That's what a backtest gives you. The money line, the worst drop, and a comparison with doing nothing.</p>
+<p>Two honest notes about this run. It pays nothing to trade, and the cash earns nothing.</p>
+<p>Real trades cost a little. And cash can earn interest. We sat in cash for about one year and ten months.</p>
+<p>Even at 5% a year, that adds under 10%. The rule ends near 29,000. Nowhere near 40.</p>
+</section>
+<section id="part-4">
+<h2>What your eye misses <a class="at" href="https://www.youtube.com/watch?v=-ocTKcYi6nA&amp;t=298s">Watch from 4:58</a></h2>
+<figure><img src="img/slide-14.jpg" alt="What your eye misses: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Now the report the script wrote. It's one file, and it opens in the browser. The three numbers again, in the cards.</p>
+<p>The rule, just holding, and the worst drop of each. The same numbers the terminal printed.</p>
+<p>Let's zoom in on the covid crash, early in 2020.</p>
+<p>It sold on the 20 eighth of February, before the worst of the crash. You can see it move to cash right there.</p>
+<p>Then it bought and sold twice more, in one week. Each time, it lost a little. That's the price bouncing off the line.</p>
+<p>And it bought back at the end of May, above where it last sold. The crash was dodged. The rebound was missed.</p>
+<p>That's called a whipsaw. The price stays close to the line, and the rule flips back and forth.</p>
+<p>Over ten years it sold 31 times. 24 of those times, it bought back higher than it sold.</p>
+<p>And 24 times, it was back in within a month.</p>
+<p>Now the long fall. Here, the rule looks good.</p>
+<p>It sold early in the fall, and stayed out of most of it. That's the year you'd show a friend, to prove the rule works.</p>
+<p>But in the spring, it switched six times in three weeks. Every flip is a trade, and in real life every trade costs something.</p>
+<p>And here's what the chart doesn't shout about. The year after, when the market came back.</p>
+<p>In 2023, holding made 26%. The rule made 11. It sat in cash through the start of the recovery.</p>
+<p>It sold 31 times, mostly small and forgettable. On a chart, you can't feel them. You can only count them.</p>
+</section>
+<section id="part-5">
+<h2>Why you need one <a class="at" href="https://www.youtube.com/watch?v=-ocTKcYi6nA&amp;t=392s">Watch from 6:32</a></h2>
+<figure><img src="img/slide-17.jpg" alt="Why you need one: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>So that's why you backtest, before you trust an idea.</p>
+<p>It counts every day, not just the ones you remember.</p>
+<p>It compares your idea with doing nothing.</p>
+<p>And it's free. Finding this out with real money would take ten years.</p>
+<p>This series is about the method, not this one rule. Nothing here says what you should buy or sell.</p>
+<p>It's for education only, and it isn't financial advice.</p>
+</section>
+<section id="part-6">
+<h2>Your checklist <a class="at" href="https://www.youtube.com/watch?v=-ocTKcYi6nA&amp;t=418s">Watch from 6:58</a></h2>
+<figure><img src="img/slide-19.jpg" alt="Your checklist: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Each episode adds one line to a checklist. Here's the first.</p>
+<p>Compare your rule with just holding, over every single day.</p>
+<p>The code is on GitHub, linked in the description. You can run it on any fund you like.</p>
+<p>This test still trusts a lot. It trusts the data, it skips the costs, and it never asks if it was lucky.</p>
+<p>Each of those can turn a good looking result into a bad one. That's where this series goes next.</p>
+</section>
+<aside class="related"><h2>More lessons</h2><ul><li><a href="../crm-earnings-2026-12/">How to Trade Salesforce Earnings (Dec 2): Expected Move, Support &amp; Resistance, 8 Option Plays | CRM</a></li><li><a href="../mrvl-earnings-2026-12/">How to Trade Marvell Earnings (Dec 1): Expected Move, Support &amp; Resistance, 8 Option Plays | MRVL</a></li><li><a href="../agent-desk/">How to Build a Multi-Agent AI Trading Bot (Claude Agent SDK + Alpaca)</a></li></ul></aside>
+</article>
+</main>
+<footer><p>Everything here is for education purposes only, and none of it is financial advice.</p><p><a href="https://www.youtube.com/@nexusfission">Nexus Fission on YouTube</a> &middot; <a href="https://github.com/nexusfissioncode/algo-trading">Code on GitHub</a></p></footer>
+</body>
+</html>

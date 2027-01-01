@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Backtest Won 90% of Its Trades and Lost Money: How to Read a Backtest | Nexus Fission</title>
+<meta name="description" content="Backtest It Yourself, part two. How to read a backtest's result: a tiny profit target lifts a rule's win rate from 37% to 90% and turns $10,000 into $9,866,...">
+<link rel="canonical" href="https://nexus-fission.github.io/backtest-02-reading-the-result/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Nexus Fission">
+<meta property="og:title" content="My Backtest Won 90% of Its Trades and Lost Money: How to Read a Backtest | Nexus Fission">
+<meta property="og:description" content="Backtest It Yourself, part two. How to read a backtest's result: a tiny profit target lifts a rule's win rate from 37% to 90% and turns $10,000 into $9,866,...">
+<meta property="og:url" content="https://nexus-fission.github.io/backtest-02-reading-the-result/">
+<meta property="og:image" content="https://nexus-fission.github.io/backtest-02-reading-the-result/thumbnail.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "name": "My Backtest Won 90% of Its Trades and Lost Money: How to Read a Backtest",
+ "description": "Backtest It Yourself, part two. How to read a backtest's result: a tiny profit target lifts a rule's win rate from 37% to 90% and turns $10,000 into $9,866, on ten years of real SPY prices from Alpaca. Win rate, expectancy, the worst drop, the Sharpe ratio and its error bar, and the benchmark, with TradingView, a small Python script and its report. For education only, not financial advice.",
+ "thumbnailUrl": [
+  "https://nexus-fission.github.io/backtest-02-reading-the-result/thumbnail.jpg",
+  "https://i.ytimg.com/vi/mmtttFYBgOY/maxresdefault.jpg"
+ ],
+ "uploadDate": "2027-01-01T08:00:17Z",
+ "duration": "PT9M38S",
+ "embedUrl": "https://www.youtube.com/embed/mmtttFYBgOY",
+ "url": "https://nexus-fission.github.io/backtest-02-reading-the-result/",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Nexus Fission",
+  "url": "https://nexus-fission.github.io/"
+ },
+ "hasPart": [
+  {
+   "@type": "Clip",
+   "name": "Words first",
+   "startOffset": 47,
+   "endOffset": 83,
+   "url": "https://www.youtube.com/watch?v=mmtttFYBgOY&t=47"
+  },
+  {
+   "@type": "Clip",
+   "name": "The win rate trap",
+   "startOffset": 83,
+   "endOffset": 136,
+   "url": "https://www.youtube.com/watch?v=mmtttFYBgOY&t=83"
+  },
+  {
+   "@type": "Clip",
+   "name": "The trades on the chart",
+   "startOffset": 136,
+   "endOffset": 193,
+   "url": "https://www.youtube.com/watch?v=mmtttFYBgOY&t=136"
+  },
+  {
+   "@type": "Clip",
+   "name": "Four numbers that matter",
+   "startOffset": 193,
+   "endOffset": 341,
+   "url": "https://www.youtube.com/watch?v=mmtttFYBgOY&t=193"
+  },
+  {
+   "@type": "Clip",
+   "name": "The trades table",
+   "startOffset": 341,
+   "endOffset": 418,
+   "url": "https://www.youtube.com/watch?v=mmtttFYBgOY&t=341"
+  },
+  {
+   "@type": "Clip",
+   "name": "Red days are normal",
+   "startOffset": 418,
+   "endOffset": 452,
+   "url": "https://www.youtube.com/watch?v=mmtttFYBgOY&t=418"
+  },
+  {
+   "@type": "Clip",
+   "name": "The report panel",
+   "startOffset": 452,
+   "endOffset": 517,
+   "url": "https://www.youtube.com/watch?v=mmtttFYBgOY&t=452"
+  },
+  {
+   "@type": "Clip",
+   "name": "Your checklist",
+   "startOffset": 517,
+   "endOffset": 578,
+   "url": "https://www.youtube.com/watch?v=mmtttFYBgOY&t=517"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="top"><a class="brand" href="../">Nexus Fission</a><span class="tag">Trading, made clear</span><a class="yt" href="https://www.youtube.com/@nexusfission">YouTube</a></header>
+<main class="page">
+<article>
+<p class="crumb"><a href="../">Lessons</a> / More lessons</p>
+<h1>My Backtest Won 90% of Its Trades and Lost Money: How to Read a Backtest</h1>
+<p class="meta">January 1, 2027 &middot; 9:38 video</p>
+<p class="lede">Backtest It Yourself, part two. How to read a backtest's result: a tiny profit target lifts a rule's win rate from 37% to 90% and turns $10,000 into $9,866, on ten years of real SPY prices from Alpaca. Win rate, expectancy, the worst drop, the Sharpe ratio and its error bar, and the benchmark, with TradingView, a small Python script and its report. For education only, not financial advice.</p>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/mmtttFYBgOY" title="My Backtest Won 90% of Its Trades and Lost Money: How to Read a Backtest" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="asof">Prices and numbers are as of the video's publication, January 1, 2027.</p>
+<p class="code">The code for this lesson: <a href="https://github.com/nexusfissioncode/algo-trading/tree/main/backtest-yourself">github.com/nexusfissioncode/algo-trading/tree/main/backtest-yourself</a></p>
+<nav class="toc"><h2>In this lesson</h2><ol><li><a href="#part-1">Words first</a></li><li><a href="#part-2">The win rate trap</a></li><li><a href="#part-3">The trades on the chart</a></li><li><a href="#part-4">Four numbers that matter</a></li><li><a href="#part-5">The trades table</a></li><li><a href="#part-6">Red days are normal</a></li><li><a href="#part-7">The report panel</a></li><li><a href="#part-8">Your checklist</a></li></ol></nav>
+<section id="part-1">
+<h2>Words first <a class="at" href="https://www.youtube.com/watch?v=mmtttFYBgOY&amp;t=47s">Watch from 0:47</a></h2>
+<figure><img src="img/slide-03.jpg" alt="Words first: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Let's start with four words. If you know them already, skip ahead.</p>
+<p>A trade is one buy, and the sell that closes it. On our chart, each trade is one bar. Green if it made money, red if it lost.</p>
+<p>The win rate is the share of trades that made money, whatever the size. 12 wins out of 32 is a win rate of 37 and a half percent.</p>
+<p>The average win is what a winning trade makes, on average. The average loss is what a losing trade costs. Here, the average win is 12 and a half percent. The average loss is under 2%.</p>
+</section>
+<section id="part-2">
+<h2>The win rate trap <a class="at" href="https://www.youtube.com/watch?v=mmtttFYBgOY&amp;t=83s">Watch from 1:23</a></h2>
+<figure><img src="img/slide-04.jpg" alt="The win rate trap: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Here's the rule we tested in part one. Own SPY while it closes above its 200 day average. Below it, sell and sit in cash.</p>
+<p>It lost 20 of its 32 trades. Most of them were small whipsaws, a percent or two each.</p>
+<p>But three trades did most of the work. 45% from 2020 to 2022. 31% from late 2023. And 26% at the very start.</p>
+<p>Now let's add a profit target. A profit target is a price where you sell as soon as it's reached. Ours is tiny, just two tenths of a percent above where we bought.</p>
+<p>Watch what it does to the bars. Every big winner gets cut off at the target.</p>
+<p>29 of the 32 trades now win. That's a win rate of 90%.</p>
+<p>But three losses are still here. And those three cost more than all 29 wins made.</p>
+</section>
+<section id="part-3">
+<h2>The trades on the chart <a class="at" href="https://www.youtube.com/watch?v=mmtttFYBgOY&amp;t=136s">Watch from 2:16</a></h2>
+<figure><img src="img/slide-06.jpg" alt="The trades on the chart: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Here's the same rule on a live chart, in TradingView. SPY, one candle a day, with the 200 day average drawn as the blue line.</p>
+<p>Early this month it closed above the line, so the rule bought. Five days later it was back under, and it sold for a small loss.</p>
+<p>And this morning, it bought again at the open.</p>
+<p>Let's zoom out a few years, to find the two biggest trades of the whole test. Together, those two made more than twice what all 20 losing trades cost.</p>
+<p>In June 2020, after the covid crash, it closed back above the line and bought.</p>
+<p>It held for a year and a half, until January 2022. That one trade made 45%.</p>
+<p>Then in the spring of 2022, the price stayed close to the line. The rule bought and sold three times in three weeks, and every one was a small loss.</p>
+<p>And in November 2023, the second big trade began. It ran until March 2025, and made 31%.</p>
+</section>
+<section id="part-4">
+<h2>Four numbers that matter <a class="at" href="https://www.youtube.com/watch?v=mmtttFYBgOY&amp;t=193s">Watch from 3:13</a></h2>
+<figure><img src="img/slide-07.jpg" alt="Four numbers that matter: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>So how do you score a backtest, if not by its win rate? The first number is expectancy. It's what one average trade is worth, after the losers are paid for.</p>
+<p>Stack every win on one side. The trend rule made about 150 percentage points in wins.</p>
+<p>Stack every loss on the other side. That's about 35 points.</p>
+<p>Share what's left over across all 32 trades, and each trade is worth about three and a half percent. That's the expectancy.</p>
+<p>The formula is the win rate times the average win, minus the loss rate times the average loss. On these ten years, the average trade made money.</p>
+<p>Now the same scale for the 90% version.</p>
+<p>29 tiny wins add up to just six points. Three losses take away seven.</p>
+<p>So each trade is worth slightly less than nothing, minus four hundredths of a percent. A high win rate, and a negative expectancy.</p>
+<p>The second number is the worst drop. It's the biggest fall of the money line from its last high point, also called the drawdown.</p>
+<p>The trend rule fell 22% at its worst. Just holding SPY fell almost 34.</p>
+<p>And the target version? Only four and a half percent. It looks like the safest of all.</p>
+<p>But it was in the fund on just 37 days, out of more than two and a half thousand. Money sitting in cash can't fall. So always read the worst drop together with the time in the market.</p>
+<p>The third number is the Sharpe ratio. It's the yearly return divided by how much the money wobbles from day to day. Higher means a smoother ride for the same return.</p>
+<p>The trend rule scores about 0.86. Just holding scores almost exactly the same.</p>
+<p>But ten years isn't much data. The error bar says how sure we can be. Here it's plus or minus 0.37, so the true Sharpe could be anywhere from about 0.1 to about one and a half.</p>
+<p>The target version scores below zero, at minus 0.1.</p>
+<p>The fourth number is the comparison with a benchmark. A benchmark is what you'd get by doing something simple instead. Here, that's just holding SPY.</p>
+<p>Holding turned $10,000 into about 40,000. The rule made 26,000. And the target version ended under 10,000.</p>
+<p>So read all four together. The expectancy, the worst drop, the Sharpe ratio, and the benchmark. None of them is the win rate.</p>
+</section>
+<section id="part-5">
+<h2>The trades table <a class="at" href="https://www.youtube.com/watch?v=mmtttFYBgOY&amp;t=341s">Watch from 5:41</a></h2>
+<figure><img src="img/slide-12.jpg" alt="The trades table: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Now let's do it in code. The script from part one is on GitHub, and now it gets a new file, called stats. Here's the expectancy line.</p>
+<p>The win rate times the average win, plus the loss rate times the average loss. The average loss is already a negative number, so it's added.</p>
+<p>Now I run the trend rule with the trades flag. It fetches ten years of daily prices from Alpaca, and lists every trade. I've sped up the waiting.</p>
+<p>Under the list are the numbers that read the result. A win rate of 37 and a half percent.</p>
+<p>An average win of 12 and a half percent, across the 12 winning trades.</p>
+<p>And an average loss of 1.8%, across the 20 losing ones.</p>
+<p>So the expectancy is plus 3.6% a trade.</p>
+<p>And the Sharpe ratio is 0.86, plus or minus 0.37. The same as just holding.</p>
+<p>Now the same rule with the target flag, set to two tenths of a percent. Almost every trade now sells on the same day it bought.</p>
+<p>The win rate jumps to 90.6%.</p>
+<p>But the expectancy is now negative. Minus four hundredths of a percent a trade.</p>
+<p>It was in the market just 1.4% of the time.</p>
+<p>And $10,000 became 9866. Holding made 40,000.</p>
+</section>
+<section id="part-6">
+<h2>Red days are normal <a class="at" href="https://www.youtube.com/watch?v=mmtttFYBgOY&amp;t=418s">Watch from 6:58</a></h2>
+<figure><img src="img/slide-13.jpg" alt="Red days are normal: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>One more thing a good backtest shows you. Lots of red days.</p>
+<p>Here's every trading day of just holding SPY, for ten years. One square a day. A green day is a day the money went up.</p>
+<p>SPY was green on 55% of days, and red on the other 45. That's about 114 red days a year.</p>
+<p>The longest run of red days in a row was eight. And still, $10,000 became 40,000.</p>
+<p>So a strategy that's green on nine days out of ten should make you suspicious, not happy. Look for what it's hiding.</p>
+</section>
+<section id="part-7">
+<h2>The report panel <a class="at" href="https://www.youtube.com/watch?v=mmtttFYBgOY&amp;t=452s">Watch from 7:32</a></h2>
+<figure><img src="img/slide-14.jpg" alt="The report panel: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>The script can also draw all of this. With the report flag and the target, it runs both versions again and writes a report file.</p>
+<p>Let's open the report in the browser. The numbers are in one table, with every trade drawn beside it.</p>
+<p>The table compares the target version, the trend rule, and just holding.</p>
+<p>The win rate. 90%, against 37.</p>
+<p>The expectancy. Slightly negative, against plus 3.6.</p>
+<p>The worst drop. Here the target version looks best.</p>
+<p>Until you see the time in the market. 1.4%.</p>
+<p>Beside the table, every trade is one bar. This is the target version. Tiny wins you can barely see, and three red losses.</p>
+<p>Now I switch to the trend rule.</p>
+<p>There's the big one. Trade 14, from June 2020 to January 2022, made 45%.</p>
+<p>And trade 27 made 31%. A few trades like these pay for all the small red ones.</p>
+<p>And here's the Sharpe ratio with its error bar, for each version. Every number on this page comes from the same run.</p>
+</section>
+<section id="part-8">
+<h2>Your checklist <a class="at" href="https://www.youtube.com/watch?v=mmtttFYBgOY&amp;t=517s">Watch from 8:37</a></h2>
+<figure><img src="img/slide-15.jpg" alt="Your checklist: a frame from the video" loading="lazy" width="1280" height="720"></figure>
+<p>Let's recap what to take away.</p>
+<p>A high win rate can hide a losing strategy. Always check the size of the wins and the losses.</p>
+<p>Expectancy is the score. It's what an average trade is worth.</p>
+<p>Read four numbers together. Expectancy, the worst drop, the Sharpe ratio with its error bar, and the benchmark.</p>
+<p>And red days are normal. Even SPY was red on almost half of all days.</p>
+<p>Each episode adds one line to the checklist. Line one came from part one. Compare your rule with just holding, over every day.</p>
+<p>Here's line two. Judge a backtest by its expectancy and its worst drop. Never by its win rate.</p>
+<p>The code is on GitHub, linked in the description. Run it on any fund, and try your own target.</p>
+<p>This is for education only. It isn't financial advice.</p>
+</section>
+<aside class="related"><h2>More lessons</h2><ul><li><a href="../backtest-01-what-is-a-backtest/">What Is a Backtest? I Replayed 10 Years of SPY, One Day at a Time</a></li><li><a href="../crm-earnings-2026-12/">How to Trade Salesforce Earnings (Dec 2): Expected Move, Support &amp; Resistance, 8 Option Plays | CRM</a></li><li><a href="../mrvl-earnings-2026-12/">How to Trade Marvell Earnings (Dec 1): Expected Move, Support &amp; Resistance, 8 Option Plays | MRVL</a></li></ul></aside>
+</article>
+</main>
+<footer><p>Everything here is for education purposes only, and none of it is financial advice.</p><p><a href="https://www.youtube.com/@nexusfission">Nexus Fission on YouTube</a> &middot; <a href="https://github.com/nexusfissioncode/algo-trading">Code on GitHub</a></p></footer>
+</body>
+</html>
